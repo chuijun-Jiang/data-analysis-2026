@@ -1,0 +1,70 @@
+# ============ 数据：一律不入库 ============
+# 原始数据体积大、可能含真实经营数据（毛利、成本、供应商），推到公开仓库等于泄密
+data/*
+!data/README.md
+
+# 常见数据文件（哪怕放在别的目录也不入库）
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.xlsb
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.db
+*.sqlite
+*.sqlite3
+*.mdb
+
+# 小型示例数据例外：放在 examples/ 下可以入库（不超过 1 MB 再放）
+!examples/*.csv
+!examples/*.xlsx
+
+# ============ Jupyter ============
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ============ Python ============
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.python-version
+
+# ============ 密钥与配置（绝不入库）============
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+*.pfx
+config.local.*
+secrets.*
+
+# ============ 输出与临时文件 ============
+# 生成的图表、报告中间件不入库，只入最终交付物
+reports/tmp/
+reports/_draft/
+*.log
+~$*
+*.tmp
+*.bak
+Thumbs.db
+desktop.ini
+
+# ============ 编辑器 / 系统 ============
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+.DS_Store
